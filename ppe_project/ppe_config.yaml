@@ -1,0 +1,30 @@
+person_class: Person
+
+required_ppe:
+  helmet:
+    classes: [helmet]
+    region: [0.00, 0.35]
+    label: "No helmet"
+  safety_vest:
+    classes: [vest]
+    region: [0.15, 0.70]
+    label: "No safety vest"
+  safety_shoes:
+    classes: [boots]
+    region: [0.75, 1.00]
+    label: "No safety shoes"
+  gloves:
+    classes: [gloves]
+    region: [0.20, 0.80]
+    label: "No gloves"
+  eye_protection:
+    classes: [goggles]
+    region: [0.00, 0.35]
+    label: "No safety goggles"
+
+hazard_classes: []
+
+conf: 0.35
+min_person_height_px: 120
+violation_seconds: 1.5
+cooldown_seconds: 30

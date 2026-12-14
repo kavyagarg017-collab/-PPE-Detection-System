@@ -1,0 +1,44 @@
+Time,Seconds,Frame,Person ID,Violation,Snapshot
+00:00:01,1.4,42,732,No safety goggles,site_00-00-01_eye_protection_ID732.jpg
+00:00:01,1.4,42,52,No safety goggles,site_00-00-01_eye_protection_ID52.jpg
+00:00:01,1.4,42,1111,No gloves,site_00-00-01_gloves_ID1111.jpg
+00:00:01,1.4,42,1111,No safety goggles,site_00-00-01_eye_protection_ID1111.jpg
+00:00:01,1.4,42,267,No safety shoes,site_00-00-01_safety_shoes_ID267.jpg
+00:00:01,1.4,42,267,No gloves,site_00-00-01_gloves_ID267.jpg
+00:00:01,1.4,42,267,No safety goggles,site_00-00-01_eye_protection_ID267.jpg
+00:00:01,1.4,42,2,No safety shoes,site_00-00-01_safety_shoes_ID2.jpg
+00:00:01,1.4,42,2,No gloves,site_00-00-01_gloves_ID2.jpg
+00:00:01,1.4,42,2,No safety goggles,site_00-00-01_eye_protection_ID2.jpg
+00:00:01,1.4,42,1,No gloves,site_00-00-01_gloves_ID1.jpg
+00:00:01,1.4,42,1,No safety goggles,site_00-00-01_eye_protection_ID1.jpg
+00:00:01,1.4,42,1270,No gloves,site_00-00-01_gloves_ID1270.jpg
+00:00:01,1.4,42,1270,No safety goggles,site_00-00-01_eye_protection_ID1270.jpg
+00:00:03,3.1,93,52,No helmet,site_00-00-03_helmet_ID52.jpg
+00:00:03,3.1,93,52,No gloves,site_00-00-03_gloves_ID52.jpg
+00:00:03,3.1,93,1111,No safety shoes,site_00-00-03_safety_shoes_ID1111.jpg
+00:00:03,3.2,96,1336,No safety goggles,site_00-00-03_eye_protection_ID1336.jpg
+00:00:03,3.5,105,1270,No safety shoes,site_00-00-03_safety_shoes_ID1270.jpg
+00:00:04,4.6,138,52,No safety shoes,site_00-00-04_safety_shoes_ID52.jpg
+00:00:04,4.6,138,1336,No gloves,site_00-00-04_gloves_ID1336.jpg
+00:00:05,5.0,150,1328,No gloves,site_00-00-05_gloves_ID1328.jpg
+00:00:05,5.0,150,1328,No safety goggles,site_00-00-05_eye_protection_ID1328.jpg
+00:00:05,5.3,159,1336,No safety shoes,site_00-00-05_safety_shoes_ID1336.jpg
+00:00:06,6.3,189,1270,No helmet,site_00-00-06_helmet_ID1270.jpg
+00:00:08,8.8,264,1,No safety shoes,site_00-00-08_safety_shoes_ID1.jpg
+00:00:09,9.4,282,1337,No safety goggles,site_00-00-09_eye_protection_ID1337.jpg
+00:00:10,10.1,303,1664,No gloves,site_00-00-10_gloves_ID1664.jpg
+00:00:10,10.1,303,1664,No safety goggles,site_00-00-10_eye_protection_ID1664.jpg
+00:00:10,10.1,303,1337,No gloves,site_00-00-10_gloves_ID1337.jpg
+00:00:10,10.7,321,1337,No safety shoes,site_00-00-10_safety_shoes_ID1337.jpg
+00:00:10,10.8,324,1543,No gloves,site_00-00-10_gloves_ID1543.jpg
+00:00:10,10.8,324,1543,No safety goggles,site_00-00-10_eye_protection_ID1543.jpg
+00:00:14,14.8,444,64,No safety shoes,site_00-00-14_safety_shoes_ID64.jpg
+00:00:14,14.8,444,64,No gloves,site_00-00-14_gloves_ID64.jpg
+00:00:14,14.8,444,64,No safety goggles,site_00-00-14_eye_protection_ID64.jpg
+00:00:16,16.4,492,1328,No helmet,site_00-00-16_helmet_ID1328.jpg
+00:00:19,19.4,582,2007,No gloves,site_00-00-19_gloves_ID2007.jpg
+00:00:19,19.4,582,2007,No safety goggles,site_00-00-19_eye_protection_ID2007.jpg
+00:00:20,20.4,612,1543,No safety shoes,site_00-00-20_safety_shoes_ID1543.jpg
+00:00:21,21.4,642,2386,No helmet,site_00-00-21_helmet_ID2386.jpg
+00:00:21,21.4,642,2386,No gloves,site_00-00-21_gloves_ID2386.jpg
+00:00:21,21.4,642,2386,No safety goggles,site_00-00-21_eye_protection_ID2386.jpg
